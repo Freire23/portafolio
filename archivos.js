@@ -87,12 +87,12 @@ const portafolio = {
 
     // EXCEL 1
 
-    "excel1-view": "",
+    "excel1-view": "https://estudusfqedu-my.sharepoint.com/:x:/g/personal/mfreire2_estud_usfq_edu_ec/cQpKyGZezCDaS5GdZvn6rFWoEgUDZO7LQPhOtHKsYPPjtKJjFg",
     "excel1-download": "MetalurgicaAndina_MFreire_AbrMay2026.xlsx",
 
     // EXCEL 2
 
-    "excel2-view": "",
+    "excel2-view": "https://estudusfqedu-my.sharepoint.com/:x:/g/personal/mfreire2_estud_usfq_edu_ec/cQoSAUhXKeumTaJ76u76oekqEgUDlXQ8uJijXpgfQfV-PXOsDQ",
     "excel2-download": "MetalurgicaAndina_MFreire_ConsolidadoMarAbrMay2026.xlsx",
 
     // POWER BI D1
