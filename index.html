@@ -1117,5 +1117,43 @@ document.getElementById('contact-location').textContent=cfg.ubicacion;
 for(const [id,arr] of [['cert-powerbi',cfg.certificadosPowerBI],['cert-excel',cfg.certificadosExcel]]){
   const valid=arr.filter(c=>c.nombre&&validPath(c.url));if(valid.length){const ul=document.getElementById(id);ul.replaceChildren();for(const c of valid){const li=document.createElement('li');const a=document.createElement('a');a.href=c.url;a.textContent=c.nombre;a.target='_blank';a.rel='noopener noreferrer';li.append(a);ul.append(li);}}
 }
-</script></body>
+</script>
+
+<script>
+// Descripciones definitivas de los proyectos
+
+const notasProyectos = {
+    "excel-project-1":
+        "Aplicación de técnicas de limpieza, validación, fórmulas y tablas dinámicas para evaluar el desempeño operativo.",
+
+    "excel-project-2":
+        "Consolidación de datos de marzo, abril y mayo de 2026 para facilitar el análisis integrado de producción y pedidos.",
+
+    "powerbi-project-1":
+        "Evaluación del cumplimiento de entregas, desempeño logístico, ingresos, costos y márgenes.",
+
+    "powerbi-project-2":
+        "Análisis de indicadores de calidad y tiempos de paro para identificar oportunidades de mejora operativa.",
+
+    "powerbi-project-3":
+        "Evaluación del desempeño productivo de marzo de 2026 mediante indicadores de producción, calidad, paros y costos.",
+
+    "powerbi-project-4":
+        "Análisis comparativo del desempeño operativo durante marzo, abril y mayo de 2026 para apoyar la toma de decisiones."
+};
+
+Object.entries(notasProyectos).forEach(([id, texto]) => {
+    const proyecto = document.getElementById(id);
+
+    if (proyecto) {
+        const nota = proyecto.querySelector(".publish-note");
+
+        if (nota) {
+            nota.textContent = texto;
+        }
+    }
+});
+
+</script>
+</body>
 </html>
